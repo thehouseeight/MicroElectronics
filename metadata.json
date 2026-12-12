@@ -1,0 +1,6 @@
+{
+  "name": "Builder Passport 2026",
+  "description": "An interactive 2026 Builder Passport website presentation inspired by Google AI Studio Wrapped, featuring kinetic chapters, stamp archives, and a 3D passport.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
